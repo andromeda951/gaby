@@ -1,16 +1,29 @@
-# Masukkan nilai tugas : 
-# 80
-# Masukkan nilai ujian : 
-# 90
+# Koordinat X : 0
+# Koordinat Y : 0
 
-# Nilai akhir = 86.81
-
-# avg = (80*3.5 + 90*7.5) / 11 = 86.82
+# Robot berada di titik asal
 
 
-print('Masukan nilai tugas')
-A = int(input())
-print('Masukan Nilai ujian')
-B = int(input())            
-avg = (A*3.5 + B*7.5) / 11
-print(f'Nilai Akhir = {avg:.2f}')
+# Jika x = 0 dan y = 0, robot berada di titik asal.
+# Jika x = 0, robot berada di sumbu Y.
+# Jika y = 0, robot berada di sumbu X.
+# Selain itu, tentukan robot berada di Kuadran I, II, III, atau IV.
+
+
+# > >= < <= == !=
+x = int(input("masukkan koordinat x: "))
+y = int(input("masukkan koordinat y: "))
+if x == 0 and y != 0:
+    print("robot berada di sumbu y")
+elif x != 0 and y == 0:
+    print("robot berada di sumbu x")
+elif x > 0 and y > 0:
+    print("tentukan robot di quadrat I")
+elif x < 0 and y > 0:
+    print("tentukan robot di quadrat II")
+elif x < 0 and y < 0:
+    print("tentukan robot di quadrat III")
+elif x > 0 and y < 0:
+    print("tentukan robot di quadrat IV")
+elif y == 0 and x == 0:
+    print("robot di titik asal")

@@ -1,21 +1,16 @@
-# Nomor pegawai         : 11
-# Jam kerja             : 50
-# Upah per jam (Rp)     : 200000
+# Bilangan pertama : 6
+# Bilangan kedua   : 25
+# Kedua bilangan BUKAN kelipatan.
 
-# Nomor Pegawai : 11
-# Total Gaji    : Rp10000000
+a = int(input("input kan bilangan pertama: ")) # 10
+b = int(input("input kan bilangan kedua: ")) # 5
+if b % a == 0 or a % b == 0:
+	print("Kedua bilangan MERUPAKAN kelipatan.")
+else:
+  	print("Kedua bilanga BUKAN kelipatan.")
 
-print('nomor pegawal:', end=" ")
-nomor_pegawai = input()
-print('jam kerja:', end=" ")
-jam_kerja = int(input())
-print('upah per jam:', end=" ")
-upah_per_jam = int(input())
-
-
-print(f'Nomor Pegawai : {nomor_pegawai}')
-print(f'Total Gaji : {jam_kerja*upah_per_jam}')
-
-
-# Nomor Pegawai : 11
-# Total Gaji    : Rp10000000
+# 6 / 24 = 0 reminder 6
+# 23 / 24 = 0 reminder 23
+# 24 / 24 = 1 reminder 0
+# 25 / 24 = 1 reminder 1
+# 26 / 24 = 1 reminder 2
